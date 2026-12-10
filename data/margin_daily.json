@@ -89,6 +89,18 @@
    "buy_change": 17600,
    "sell": 118900,
    "sell_change": -3900
+  },
+  "2026-12-08": {
+   "buy": 1201900,
+   "buy_change": -16600,
+   "sell": 111100,
+   "sell_change": -7800
+  },
+  "2026-12-09": {
+   "buy": 1127700,
+   "buy_change": -74200,
+   "sell": 110200,
+   "sell_change": -900
   }
  },
  "6777": {
@@ -179,6 +191,18 @@
   "2026-12-07": {
    "buy": 199000,
    "buy_change": -600,
+   "sell": 100,
+   "sell_change": 0
+  },
+  "2026-12-08": {
+   "buy": 205700,
+   "buy_change": 6700,
+   "sell": 100,
+   "sell_change": 0
+  },
+  "2026-12-09": {
+   "buy": 206300,
+   "buy_change": 600,
    "sell": 100,
    "sell_change": 0
   }
@@ -273,6 +297,18 @@
    "buy_change": 50200,
    "sell": 760900,
    "sell_change": 28000
+  },
+  "2026-12-08": {
+   "buy": 4777800,
+   "buy_change": -60900,
+   "sell": 694000,
+   "sell_change": -66900
+  },
+  "2026-12-09": {
+   "buy": 4893400,
+   "buy_change": 115600,
+   "sell": 810800,
+   "sell_change": 116800
   }
  }
 }
