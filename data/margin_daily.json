@@ -101,6 +101,12 @@
    "buy_change": -74200,
    "sell": 110200,
    "sell_change": -900
+  },
+  "2026-12-10": {
+   "buy": 1078300,
+   "buy_change": -49400,
+   "sell": 141100,
+   "sell_change": 30900
   }
  },
  "6777": {
@@ -205,6 +211,12 @@
    "buy_change": 600,
    "sell": 100,
    "sell_change": 0
+  },
+  "2026-12-10": {
+   "buy": 204600,
+   "buy_change": -1700,
+   "sell": 200,
+   "sell_change": 100
   }
  },
  "8308": {
@@ -309,6 +321,12 @@
    "buy_change": 115600,
    "sell": 810800,
    "sell_change": 116800
+  },
+  "2026-12-10": {
+   "buy": 4945100,
+   "buy_change": 51700,
+   "sell": 686400,
+   "sell_change": -124400
   }
  }
 }
